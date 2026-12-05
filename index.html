@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Política de Privacidad y Eliminación de Cuenta — Finanzas CVD</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: #09090B;
+      color: #F4F4F5;
+      line-height: 1.6;
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 32px 20px;
+    }
+    h1, h2 { color: #00E676; }
+    h1 { border-bottom: 1px solid #27272A; padding-bottom: 12px; }
+    h2 { margin-top: 28px; }
+    .card {
+      background: #141418;
+      border: 1px solid #27272A;
+      border-radius: 12px;
+      padding: 18px 20px;
+      margin: 18px 0;
+    }
+    a { color: #00E676; }
+    code { background: #1F1F23; padding: 2px 6px; border-radius: 4px; }
+  </style>
+</head>
+<body>
+
+  <h1>Política de Privacidad — Finanzas CVD</h1>
+  <p>
+    <strong>Última actualización:</strong> Diciembre de 2026<br>
+    <strong>Aplicación:</strong> Finanzas CVD (<code>com.chileanvida.finanzascvd</code>)<br>
+    <strong>Responsable:</strong> Francisco Javier Asenjo Montenegro (Puerto Montt, Chile)<br>
+    <strong>Correo de contacto:</strong> <a href="mailto:faficscs@gmail.com">faficscs@gmail.com</a>
+  </p>
+
+  <h2>1. Información que recopilamos y su finalidad</h2>
+  <ul>
+    <li><strong>Cuenta y autenticación:</strong> Al iniciar sesión con Google mediante Firebase Authentication, tratamos tu identificador único (<code>uid</code>) y correo electrónico para gestionar tu acceso, el período de prueba gratuita de 3 días (72 horas) y el estado de tu licencia.</li>
+    <li><strong>Registros financieros y ventas por catálogo:</strong> Tus cuentas, categorías, metas, movimientos y ventas se guardan de forma local en tu dispositivo. Si tienes desbloqueo activo y usas el respaldo opcional en la nube, tus datos se almacenan cifrados en Cloud Firestore asociados a tu cuenta.</li>
+    <li><strong>Historial de compras:</strong> Si adquieres un producto único mediante Google Play Billing (<code>desbloqueo_permanente</code>, <code>sin_anuncios</code> o <code>pack_completo</code>), validamos el comprobante en servidor frente a Google Play Developer API y conservamos un hash técnico SHA-256 para acreditar tu compra y prevenir fraudes.</li>
+    <li><strong>Publicidad y seguridad:</strong> La versión con anuncios usa Google AdMob (que puede tratar el Identificador de Publicidad de Android <code>AD_ID</code>) y Firebase App Check / Google Play Integrity para proteger el acceso a nuestros servidores.</li>
+  </ul>
+
+  <h2>2. Seguridad y terceros</h2>
+  <p>
+    No vendemos ni alquilamos tus datos personales ni financieros. Todas las comunicaciones se cifran en tránsito mediante HTTPS/TLS. Utilizamos servicios de infraestructura de Google: <strong>Firebase</strong>, <strong>Google Play</strong> y <strong>Google AdMob</strong>.
+  </p>
+
+  <div class="card" id="eliminar-cuenta">
+    <h2>3. Eliminación de Cuenta y Datos</h2>
+    <p>Puedes eliminar tu cuenta de <strong>Finanzas CVD</strong> y tus datos asociados en la nube mediante dos vías:</p>
+    <p><strong>Opción 1 — Desde la aplicación (inmediato):</strong></p>
+    <ol>
+      <li>Abre <strong>Finanzas CVD</strong> con tu sesión iniciada.</li>
+      <li>Ve a <strong>Ajustes</strong> (ícono de engranaje) y selecciona <strong>Eliminar mi cuenta y datos</strong>.</li>
+      <li>Confirma la eliminación. Se borrará tu respaldo en la nube, tu registro de licencia vinculada y tu cuenta de acceso.</li>
+    </ol>
+    <p><strong>Opción 2 — Solicitud por correo (si desinstalaste la app):</strong></p>
+    <p>
+      Envía un correo desde tu cuenta registrada a <a href="mailto:faficscs@gmail.com">faficscs@gmail.com</a> con el asunto <code>Solicitud de eliminación de cuenta - Finanzas CVD</code>. Procesaremos la baja en un plazo máximo de 15 días hábiles.
+    </p>
+    <p>
+      <em>Nota sobre retención antifraude:</em> Se eliminan tu perfil de Firebase Auth, tu respaldo en <code>respaldos_usuarios</code> y tu documento en <code>usuarios_licencia</code>. Únicamente puede conservarse de forma disociada el hash técnico anónimo de comprobantes de compra validados para prevenir reutilización indebida.
+    </p>
+  </div>
+
+  <h2>4. Menores de edad y contacto</h2>
+  <p>
+    Finanzas CVD está dirigida a personas mayores de 13 años y no recopila intencionalmente datos de niños. Para cualquier consulta sobre privacidad, escribe a <a href="mailto:faficscs@gmail.com">faficscs@gmail.com</a>.
+  </p>
+
+</body>
+</html>
